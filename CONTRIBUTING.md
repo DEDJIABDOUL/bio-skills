@@ -36,6 +36,13 @@ Les tests vérifient aussi les liens, les noms, les renvois entre skills et leur
 
 `0.x.0` pour une nouvelle skill ou un changement de comportement, `0.x.y` pour une correction. Le numéro vit dans `.claude-plugin/plugin.json`.
 
+Pour publier une version, une fois la pull request fusionnée et la CI verte sur `main` :
+
+1. Vérifier que `.claude-plugin/plugin.json` et `CHANGELOG.md` portent le même numéro.
+2. Créer la release sur ce commit, avec la section du changelog comme notes :
+   `gh release create vX.Y.Z --target main --title vX.Y.Z --notes-file notes.md`
+3. Installer la version publiée dans une configuration vide, pour vérifier qu'elle fonctionne.
+
 ## Données
 
 Aucune donnée de patient, même anonymisée, dans une issue, un test ou un exemple.
