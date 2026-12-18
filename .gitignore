@@ -4,3 +4,9 @@ __pycache__/
 work/
 .nextflow*
 .snakemake/
+
+# Local material, not part of the plugin
+CV_*.pdf
+*DESIGN.md
+bioskills_cover_img.png
+capture/

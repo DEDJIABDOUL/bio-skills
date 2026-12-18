@@ -55,8 +55,6 @@ claude plugin update bio-skills@bio-skills
 
 Prérequis : Claude Code, Git, et Python 3.9 ou plus récent pour les scripts de contrôle. Sous Windows, les outils Bioconda demandent WSL2 : la skill `bio-env` t'accompagne.
 
-Tant que le dépôt est privé, il faut un compte GitHub qui y a accès.
-
 </details>
 
 ## Quelle skill pour ma situation ?
