@@ -1,0 +1,37 @@
+name: Une skill s'est trompée
+description: L'agent a fait une erreur malgré une skill, ou à cause d'elle.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Ne colle aucune donnée de patient, aucun identifiant d'échantillon réel ni aucune clé d'accès.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill et version
+      placeholder: data-contract, 0.3.0
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Ta demande à l'agent
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Ce qu'il a fait, et ce qu'il aurait dû faire
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Conséquence
+      options:
+        - Résultat faux
+        - Plantage ou blocage
+        - Perte de temps
+        - Skill non déclenchée, ou déclenchée à tort
+    validations:
+      required: true

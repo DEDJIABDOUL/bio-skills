@@ -17,8 +17,9 @@ New or vague idea? Always start with `/bio-skills:anamnesis`, which questions th
 3. `/bio-skills:workflow-setup`: get the pipeline running, from tiny test to full dataset.
 4. `/bio-skills:pipeline-monitoring`: follow the run, then account for every sample.
 5. `/bio-skills:omics-analysis`: specialist guide for the assay, QC gates, statistics, interpretation.
-6. `/bio-skills:analysis-review`: validity, reproducibility, plan compliance.
-7. `/bio-skills:repro-release`: freeze it so that someone else gets the same numbers.
+6. `/bio-skills:refute`: attack the main results before believing them.
+7. `/bio-skills:analysis-review`: validity, reproducibility, plan compliance.
+8. `/bio-skills:repro-release`: freeze it so that someone else gets the same numbers.
 
 If no maintained pipeline fits, insert flow B before step 3.
 
@@ -34,6 +35,7 @@ If no maintained pipeline fits, insert flow B before step 3.
 ## At any time
 
 - Crash, or a result that looks wrong: `/bio-skills:diagnosing-pipelines`.
+- After an incident or a finished project: `/bio-skills:retro`.
 - Pipeline figure or schematic: `/bio-skills:bio-diagrams`.
 - Data already in hand, no plan: flow A, step 1. The design may be fixed, but the claims it supports are not.
 - Inherited analysis, or a paper to reproduce: `/bio-skills:analysis-review`, then `/bio-skills:repro-release`.

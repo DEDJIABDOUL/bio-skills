@@ -1,6 +1,6 @@
 {
-  "name": "bio-skills-local",
-  "owner": { "name": "bio-skills" },
+  "name": "bio-skills",
+  "owner": { "name": "DEDJIABDOUL", "url": "https://github.com/DEDJIABDOUL" },
   "description": "Engineering discipline for bioinformatics and genomics workflows.",
   "plugins": [
     {

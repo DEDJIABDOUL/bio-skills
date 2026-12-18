@@ -34,7 +34,7 @@ Numbers in the guides are **orientation**, not laws: they vary with tissue, kit 
 3. **Structure**: PCA or similar, coloured by every known variable, technical ones included. Explain the main axes before testing anything.
 4. **Positive control**: something that must be true (a knocked-out gene goes down, sex genes separate the sexes, a known marker is in its cell type). If it fails, stop and call the Skill tool with "bio-skills:diagnosing-pipelines".
 5. **Planned tests**, with the model in the plan.
-6. **Robustness**: does the main result survive a permuted-label control, dropping any one sample, and a reasonable alternative method?
+6. **Robustness**: for each result that a conclusion rests on, call the Skill tool with "bio-skills:refute".
 
 ## 4. Interpret
 

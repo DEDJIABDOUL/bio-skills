@@ -7,7 +7,7 @@ description: Review a bioinformatics analysis or pipeline on three separate axes
 
 Review three axes **separately** and report them separately: an analysis can be perfectly reproducible and wrong. If the user agrees to subagents, give each axis to its own; otherwise make three distinct passes.
 
-First pin what is under review: commit, results folder, and the claims made. Read `ANALYSIS_PLAN.md` and `DATA.md` if present.
+First pin what is under review: commit, results folder, and the claims made. Read `ANALYSIS_PLAN.md`, `DATA.md` and `CLAIMS.md` if present.
 
 ## Axis 1: Validity
 

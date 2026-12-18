@@ -1,0 +1,22 @@
+name: Proposer une skill ou un guide
+description: Une erreur récurrente qu'aucune skill ne couvre.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: failure
+    attributes:
+      label: L'erreur à corriger
+      description: Un cas réel où l'agent se trompe, sans donnée sensible.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Ce que ferait un bon spécialiste
+      description: Avec des références si possible.
+    validations:
+      required: true
+  - type: input
+    id: overlap
+    attributes:
+      label: Skill existante la plus proche
