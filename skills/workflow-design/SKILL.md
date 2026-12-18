@@ -38,6 +38,6 @@ Keep workflow logic, parameters (science), and the execution profile (infrastruc
 
 ## 5. Size it
 
-Run one typical sample and the largest sample, and record time, peak memory and disk from the engine's trace. Extrapolate total cost and tell the user **before** the full run. Retry with more memory only on out-of-memory exits (137 and the scheduler's equivalent); other errors should fail at once.
+Run one typical sample and the largest sample, and record time, peak memory and disk from the engine's trace. Extrapolate total cost and tell the user **before** the full run. Retry with more memory only on out-of-memory exits (137 and the scheduler's equivalent); other errors should fail at once. Snakemake cannot filter retries by exit code, so enable them only on the memory-hungry rules.
 
 Done when the table is complete, every gather has a key, and the user has approved the graph.

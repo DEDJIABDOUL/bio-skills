@@ -9,10 +9,7 @@ Act as the result's **opponent**. A result earns trust by surviving attacks that
 
 ## 1. Pin the claim
 
-Write one sentence holding the effect, its direction, its size, the population and the comparison. Add it to `CLAIMS.md`:
-
-| ID | Claim | Evidence (file, commit) | Attacks | Status |
-|---|---|---|---|---|
+Write one sentence holding the effect, its direction, its size, the population and the comparison. Find its row in `CLAIMS.md`, or add one marked `unplanned` (create the file if needed, with the columns ID, Claim, Evidence, Attacks, Status).
 
 If the sentence cannot be made precise enough to be false, that is the finding: return it to the user.
 

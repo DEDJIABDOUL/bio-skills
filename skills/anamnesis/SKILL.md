@@ -55,4 +55,9 @@ If the user wants to stop early, write the brief with the remaining points marke
 
 One page: need, users, success criterion, data, output, constraints, scope in and out, decisions with their reasons, assumptions, open questions (each with how it will be settled), first small step.
 
-Done when every system is settled, assumed or not applicable, and the user has confirmed the brief. Then name the next skill: "bio-skills:study-design" for an experiment or analysis, "bio-skills:workflow-design" for a pipeline or tool.
+Done when every system is settled, assumed or not applicable, and the user has confirmed the brief. Then name the next skill:
+
+- experiment or analysis: "bio-skills:study-design";
+- tool or package: "bio-skills:tool-dev";
+- custom pipeline: "bio-skills:workflow-design";
+- any build too large for one session: "bio-skills:bio-issues" first, to split it.

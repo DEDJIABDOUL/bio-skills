@@ -35,6 +35,33 @@ class StagedTest(unittest.TestCase):
     def test_large_file(self):
         self.assertEqual(self.run_repo({"big.tsv": b"0" * 2_000_000}, "--max-mb", "1")[0], 1)
 
+    def test_interval_bed_warns_but_plink_bed_is_blocked(self):
+        code, out = self.run_repo({"assets/targets.bed": b"chr1\t0\t10\n"})
+        self.assertEqual(code, 0)
+        self.assertIn("WARN", out)
+        self.assertEqual(self.run_repo({"cohort.bed": b"\x6c\x1b\x01\xff"})[0], 1)
+
+    def test_identifying_columns_warn(self):
+        code, out = self.run_repo({"meta.csv": b"sample,Date of birth,Last_name\nS1,x,y\n"})
+        self.assertEqual(code, 0)
+        self.assertIn("Date of birth, Last_name", out)
+
+    def test_ordinary_tables_stay_silent(self):
+        files = {"sheet.csv": b"sample,condition,file_name,gene_name\nS1,ctl,a,b\n", "counts.tsv": b"gene_id\tS1\n"}
+        self.assertIn("0 warning(s)", self.run_repo(files)[1])
+
+    def test_notebook_outputs_warn(self):
+        full = b'{"cells": [{"cell_type": "code", "outputs": [{"text": "x"}]}]}'
+        self.assertIn("WARN", self.run_repo({"a.ipynb": full})[1])
+        self.assertIn("0 warning(s)", self.run_repo({"a.ipynb": b'{"cells": [{"outputs": []}]}'})[1])
+
+    def test_omics_gitignore(self):
+        rules = (SCRIPT.parents[1] / "omics.gitignore").read_bytes()
+        names = {"raw/S1_R1.fastq.gz": b"x", "a.bam": b"x", "work/x.txt": b"x", "tests/data/tiny.bam": b"x", "main.nf": b"x"}
+        out = self.run_repo({".gitignore": rules, **names})[1]
+        self.assertIn("tests/data/tiny.bam", out)
+        self.assertIn("3 staged file(s), 0 error(s)", out)
+
     def test_secret(self):
         token = b"ghp_" + b"a" * 36
         code, out = self.run_repo({"conf.ini": b"token=" + token})

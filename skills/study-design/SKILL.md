@@ -41,4 +41,11 @@ One heading per level above, holding the decision and its reason. Finish with:
 - **Deviations**: empty table (date, change, reason, results already seen: yes/no). Later changes go here, and the sections above stay as written.
 - **Claims this design cannot support**: at least one.
 
-Done when every level has a decision or an explicit "unknown, resolved by X", and the user has confirmed the plan.
+## CLAIMS.md
+
+Open the claims register with one row per planned claim, status `planned`. Later skills fill in the rest:
+
+| ID | Claim | Evidence (file, commit) | Attacks | Status |
+|---|---|---|---|---|
+
+Done when every level has a decision or an explicit "unknown, resolved by X", every planned claim has a row, and the user has confirmed the plan.

@@ -6,7 +6,9 @@ keep-going: true
 rerun-incomplete: true
 printshellcmds: true
 show-failed-logs: true
-retries: 1
+# No blanket retry: Snakemake would repeat every error. On a rule that can run
+# out of memory, set `retries: 2` in the rule; the resources below then grow.
+retries: 0
 default-resources:
   mem_mb: attempt * 4000
   runtime: attempt * 240

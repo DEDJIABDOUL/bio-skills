@@ -14,14 +14,14 @@ New or vague idea? Always start with `/bio-skills:anamnesis`, which questions th
 
 1. `/bio-skills:study-design`: biological question to `ANALYSIS_PLAN.md`.
 2. `/bio-skills:data-contract`: prove the inputs are what the plan says they are.
-3. `/bio-skills:workflow-setup`: get the pipeline running, from tiny test to full dataset.
-4. `/bio-skills:pipeline-monitoring`: follow the run, then account for every sample.
-5. `/bio-skills:omics-analysis`: specialist guide for the assay, QC gates, statistics, interpretation.
+3. `/bio-skills:omics-analysis`: read the specialist guide, then choose pipeline and parameters.
+4. `/bio-skills:workflow-setup`: get the pipeline running, from tiny test to full dataset.
+5. `/bio-skills:pipeline-monitoring`: follow the run, then account for every sample. Then return to `omics-analysis` for QC gates, statistics and interpretation.
 6. `/bio-skills:refute`: attack the main results before believing them.
 7. `/bio-skills:analysis-review`: validity, reproducibility, plan compliance.
 8. `/bio-skills:repro-release`: freeze it so that someone else gets the same numbers.
 
-If no maintained pipeline fits, insert flow B before step 3.
+If no maintained pipeline fits, insert flow B before step 4.
 
 ## Flow B: idea to tool or pipeline
 

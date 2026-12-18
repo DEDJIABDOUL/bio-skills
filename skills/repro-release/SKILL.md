@@ -11,6 +11,8 @@ The test is a **clean-room run**: a fresh clone, on another machine or an empty 
 
 List the figures, tables and numbers that must come back, each with a tolerance (exact, or within X). Map each to the command and code that produce it.
 
+Read `CLAIMS.md` if present. Every claim made in the release needs evidence and a tested status; show the user any that is still `planned`, weakened or refuted, so that the text can be changed to match.
+
 ## 2. Freeze
 
 - Code: a tagged commit, clean tree.
