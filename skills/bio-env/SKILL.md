@@ -15,7 +15,7 @@ Report what exists: OS and architecture, `conda`/`mamba`/`micromamba`/`docker`/`
 
 **Apple Silicon**: check that the package exists for `osx-arm64`; otherwise use an `osx-64` environment or a container.
 
-If no manager exists, propose Miniforge or micromamba. Installing a manager, editing shell start-up files or using `sudo` needs the user's agreement first.
+If no manager exists, propose **Miniforge**: it provides both `conda` and `mamba`, and the conda modes of Nextflow and Snakemake call `conda`. Keep micromamba for CI and containers. The commands below use `micromamba`; `mamba` or `conda` accept the same ones except where noted. Installing a manager, editing shell start-up files or using `sudo` needs the user's agreement first.
 
 ## 2. Declare
 
@@ -38,7 +38,7 @@ Done when every declared tool has run, and the versions were shown to the user.
 
 ## 4. Lock
 
-Commit `environment.yml` (intent) and a lockfile (exact builds): `conda-lock`, or `micromamba env export --explicit > linux-64.lock`. The explicit export omits pip packages. For release, build a container and refer to it by digest.
+Commit `environment.yml` (intent) and a lockfile (exact builds): `conda-lock`, or `micromamba env export --explicit > linux-64.lock` (with conda: `conda list --explicit`). The explicit export omits pip packages. For release, build a container and refer to it by digest.
 
 To change a tool: edit the file, rebuild, rerun the tests, commit both files together.
 

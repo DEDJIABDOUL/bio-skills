@@ -1,0 +1,38 @@
+# Raw and processed omics data: record their location in DATA.md instead.
+*.fastq
+*.fq
+*.fastq.*
+*.fq.*
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.*
+*.bcf
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.RData
+*.pod5
+*.fast5
+*.mzML
+
+# Tiny test fixtures are allowed.
+!tests/**
+tests/**/work/
+
+# Workflow engines
+work/
+.nextflow*
+.snakemake/
+results/
+
+# Secrets and local files
+.env
+*.pem
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/

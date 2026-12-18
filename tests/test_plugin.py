@@ -55,6 +55,12 @@ class PluginTest(unittest.TestCase):
                 if name != "ask-bio":
                     self.assertIn(f"/bio-skills:{name}`", SKILLS["ask-bio"])
 
+    def test_every_skill_states_when_it_is_done(self):
+        for name, text in SKILLS.items():
+            if name != "ask-bio":
+                with self.subTest(skill=name):
+                    self.assertIn("Done when", text)
+
     def test_version_is_in_changelog(self):
         version = json.loads((ROOT / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))["version"]
         self.assertIn(f"## {version} ", (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"))

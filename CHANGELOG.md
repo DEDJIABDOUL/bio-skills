@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.1 - 2026-12-18
+
+- Parcours A : le guide omique se lit avant de choisir le pipeline.
+- `anamnesis` oriente vers `tool-dev` et `bio-issues` quand il s'agit d'un outil.
+- `CLAIMS.md` est ouvert par `study-design`, complété par `omics-analysis`, `refute` et `analysis-review`, vérifié par `repro-release`.
+- `bio-commit` : modèle `.gitignore` omique et étape pull request.
+- `check_staged.py` : un petit `.bed` d'intervalles ne bloque plus ; avertit sur les colonnes identifiantes, les tableurs et les sorties de notebook ; bloque les `.bed` PLINK.
+- Snakemake : plus de relance automatique de toutes les erreurs.
+- `bio-env` recommande Miniforge, que les modèles attendent.
+
 ## 0.3.0 - 2026-12-18
 
 - Nouvelles skills : `refute` et `retro`.

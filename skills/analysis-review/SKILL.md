@@ -39,4 +39,6 @@ First pin what is under review: commit, results folder, and the claims made. Rea
 
 One section per axis. For each finding: location, evidence, the claim it affects, and the cheapest check or fix. Grade it **blocks the claim**, **weakens the claim** or **polish**. Say what you could not check.
 
-End with each main claim marked supported, weakened or unsupported. Every checklist line must be answered, even by "not applicable".
+End with each main claim marked supported, weakened or unsupported, and carry that status into `CLAIMS.md`.
+
+Done when every checklist line is answered, even by "not applicable", and every main claim has a status.

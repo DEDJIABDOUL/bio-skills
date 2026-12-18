@@ -27,16 +27,20 @@ Numbers in the guides are **orientation**, not laws: they vary with tissue, kit 
 - `ANALYSIS_PLAN.md` exists; otherwise call the Skill tool with "bio-skills:study-design".
 - Inputs are verified in `DATA.md`; otherwise call it with "bio-skills:data-contract".
 
-## 3. Run through gates
+## 3. Choose, then run
 
-1. **One sample** from start to end, then look at the raw signal in a genome browser or equivalent.
+Choose the pipeline and its key parameters from the guide, and have the user confirm them. To launch it, call the Skill tool with "bio-skills:workflow-setup". If processed data (count matrix, VCF, peaks) already exists, check how it was made against the guide instead.
+
+## 4. Pass the gates
+
+1. **One sample** complete: look at its raw signal in a genome browser or equivalent.
 2. **All samples**, then the **QC gate**: a table of samples by metrics, with a verdict for each. Exclusions follow the plan's rules and are decided before looking at the outcome.
 3. **Structure**: PCA or similar, coloured by every known variable, technical ones included. Explain the main axes before testing anything.
 4. **Positive control**: something that must be true (a knocked-out gene goes down, sex genes separate the sexes, a known marker is in its cell type). If it fails, stop and call the Skill tool with "bio-skills:diagnosing-pipelines".
-5. **Planned tests**, with the model in the plan.
+5. **Planned tests**, with the model in the plan. Fill in the evidence for each claim in `CLAIMS.md`.
 6. **Robustness**: for each result that a conclusion rests on, call the Skill tool with "bio-skills:refute".
 
-## 4. Interpret
+## 5. Interpret
 
 For each main result, give effect size, uncertainty, number of independent units, and the **strongest alternative explanation**. Separate what was measured, what was inferred, and what is speculation. Enrichment and network results are hypotheses to test.
 

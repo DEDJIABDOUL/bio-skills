@@ -1,6 +1,6 @@
 {
   "name": "bio-skills",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Specialist and engineering skills for bioinformatics: project framing, omics analysis, workflow setup and monitoring, tool development, environments, CI/CD and reproducible release.",
   "author": { "name": "DEDJIABDOUL", "url": "https://github.com/DEDJIABDOUL" },
   "repository": "https://github.com/DEDJIABDOUL/bio-skills",

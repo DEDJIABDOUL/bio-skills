@@ -87,7 +87,8 @@ flowchart TB
     subgraph A["Parcours A : de la question au résultat"]
         direction TB
         design["study-design<br/>planifier"] --> contract["data-contract<br/>vérifier les données"]
-        contract --> setup["workflow-setup<br/>mettre en place"]
+        contract --> method["omics-analysis<br/>choisir la méthode"]
+        method --> setup["workflow-setup<br/>mettre en place"]
         setup --> monitor["pipeline-monitoring<br/>surveiller"]
         monitor --> omics["omics-analysis<br/>analyser"]
         omics --> refute["refute<br/>attaquer le résultat"]
@@ -177,7 +178,7 @@ Les skills se transmettent le travail par des fichiers, pas par la conversation.
 | `ANALYSIS_PLAN.md` | Plan décidé avant les résultats, et ses écarts | `study-design` |
 | `DATA.md` | Provenance, sommes de contrôle, références, vérifications | `data-contract` |
 | `RUNS.md` | Chaque exécution : version, paramètres, résultat | `workflow-setup`, `pipeline-monitoring` |
-| `CLAIMS.md` | Chaque affirmation, ses preuves, les attaques subies | `refute` |
+| `CLAIMS.md` | Chaque affirmation, ses preuves, les attaques subies, son statut | `study-design`, puis `omics-analysis`, `refute` et `analysis-review` |
 
 Trois scripts de contrôle sont fournis. Ils n'ont besoin que de Python :
 

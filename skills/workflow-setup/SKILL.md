@@ -7,7 +7,7 @@ description: Put a bioinformatics workflow in place and get it running. Use when
 
 Climb a **ladder** of runs, each larger than the last. A rung must pass before the next one, so errors cost minutes instead of days.
 
-For custom pipelines, the steps must already be agreed: if not, call the Skill tool with "bio-skills:workflow-design".
+Two choices come first. For omics data, the pipeline and parameters come from the assay's guide: if it has not been read, call the Skill tool with "bio-skills:omics-analysis". For custom pipelines, the steps must be agreed: if not, call it with "bio-skills:workflow-design".
 
 ## 1. Ground
 
