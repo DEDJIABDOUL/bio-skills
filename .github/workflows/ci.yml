@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tests
+        run: python -m unittest discover tests
+      - name: No omics data or credentials in the repository
+        shell: bash
+        run: |
+          # Stage every tracked file against an empty history, then screen them all.
+          git checkout --quiet --orphan screen
+          python skills/bio-commit/scripts/check_staged.py
