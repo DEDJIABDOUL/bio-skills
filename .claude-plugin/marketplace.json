@@ -1,0 +1,12 @@
+{
+  "name": "bio-skills-local",
+  "owner": { "name": "bio-skills" },
+  "description": "Engineering discipline for bioinformatics and genomics workflows.",
+  "plugins": [
+    {
+      "name": "bio-skills",
+      "source": "./",
+      "description": "Study design, data contracts, pipeline TDD, diagnosis, review and reproducible release for bioinformatics."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Save as profiles/default/config.yaml and run: snakemake --profile profiles/default
+# For SLURM, install snakemake-executor-plugin-slurm and add: executor: slurm
+cores: 4
+software-deployment-method: conda
+keep-going: true
+rerun-incomplete: true
+printshellcmds: true
+show-failed-logs: true
+retries: 1
+default-resources:
+  mem_mb: attempt * 4000
+  runtime: attempt * 240

@@ -1,0 +1,12 @@
+# Starting point: rename it, keep only what the project uses,
+# and pin each tool to the version you tested.
+name: my-bio-project
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - samtools=1.25
+  - pysam
+  - pytest
+  - ruff
